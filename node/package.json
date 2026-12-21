@@ -1,0 +1,17 @@
+{
+  "name": "predicted-stocks-race-01-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Node 22 live US equities trading bot for predicted-stocks-race-01 (MPPM gamma=10).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "bind": "node bind.mjs",
+    "bot": "node bot.mjs",
+    "dry-run": "DRY_RUN=1 ONCE=1 node bot.mjs",
+    "backtest": "node ../backtest/sim-mppm.mjs"
+  }
+}
