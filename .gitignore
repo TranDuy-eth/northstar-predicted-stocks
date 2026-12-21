@@ -1,7 +1,8 @@
 node_modules/
 .env
 .env.*
-state/bot-state.json
+state/
 *.log
+*.tar.gz
 .DS_Store
 Thumbs.db

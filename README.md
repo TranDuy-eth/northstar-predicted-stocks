@@ -1,5 +1,9 @@
 # predicted-stocks-race-01 — Risk-Parity Multi-Horizon Trend Bot
 
+[![make.fun · predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![rank](https://make.fun/badge/predicted-stocks-race-01/TranDuy-eth/northstar-predicted-stocks/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![reward](https://make.fun/badge/predicted-stocks-race-01/TranDuy-eth/northstar-predicted-stocks/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+
 Zero-dependency **Node 22** US equities trading bot targeting annualized **MPPM($\gamma=10$)** (`252` trading days/year) and low `max_drawdown` on `predicted.gg`.
 
 ## Strategy Architecture (`node/bot.mjs`)
